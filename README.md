@@ -59,3 +59,13 @@ yarn build
 ```bash
 yarn test
 ```
+
+Example
+
+```bash
+nvm install 20.17.0
+nvm use 20.17.0
+yarn -v                    # should be 1.22.22
+yarn install
+yarn start
+```
